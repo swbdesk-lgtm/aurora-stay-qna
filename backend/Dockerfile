@@ -23,6 +23,9 @@ HuggingFaceEmbeddings( \
     encode_kwargs={'normalize_embeddings': True} \
 )"
 
+# Declare the port used by Gunicorn
+EXPOSE 7860
+
 # Force offline mode at runtime so it uses the cached model
 ENV TRANSFORMERS_OFFLINE=1
 ENV HF_HUB_OFFLINE=1
